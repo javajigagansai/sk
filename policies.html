@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>SK Insurance | Policies</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>if(!localStorage.getItem('skinsurance_auth_session'))window.location.replace('auth.html');</script>
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo-area"><h1>SK <span>Insurance</span></h1></a>
+  <nav><ul id="navMenu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="policies.html" class="active">Policies</a></li>
+    <li><a href="claims.html">Claims</a></li>
+    <li><a href="network.html">Network</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="quote.html" class="nav-btn"><i class="fas fa-file-invoice-dollar"></i> Get Quote</a></li>
+  </ul></nav>
+  <button class="ham" onclick="document.getElementById('navMenu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</header>
+
+<div class="page-banner">
+  <h1><i class="fas fa-shield-alt"></i> Available Policies</h1>
+  <p>Browse and explore our comprehensive insurance offerings</p>
+</div>
+
+<div class="container">
+  <div class="search-filter-bar">
+    <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchInput" placeholder="Search policies…"></div>
+    <div class="filter-chips" id="filterChips">
+      <span class="chip active" data-cat="All">All</span>
+      <span class="chip" data-cat="Health">Health</span>
+      <span class="chip" data-cat="Life">Life</span>
+      <span class="chip" data-cat="Vehicle">Vehicle</span>
+      <span class="chip" data-cat="Home">Home</span>
+      <span class="chip" data-cat="Business">Business</span>
+      <span class="chip" data-cat="Travel">Travel</span>
+    </div>
+    <a href="quote.html" class="btn btn-primary" style="white-space:nowrap"><i class="fas fa-file-invoice-dollar"></i> Get Quote</a>
+  </div>
+
+  <div class="events-grid" id="eventsGrid"></div>
+  <div class="empty-state" id="emptyState" style="display:none">
+    <i class="fas fa-exclamation-circle"></i>
+    <h3>No policies found</h3>
+    <p style="color:#6b7280">Try changing your search or filter</p>
+  </div>
+</div>
+
+<footer style="text-align:center;background:#0d47a1;color:rgba(255,255,255,.7);padding:1.5rem">
+  &copy; 2026 SK Insurance | <a href="admin/dashboard.html" style="color:var(--orange)">Admin</a>
+</footer>
+
+<script src="js/db.js"></script><script src="js/auth.js"></script><script src="js/script.js"></script>
+<script>
+let allEvents = [], activeCat = 'All';
+document.addEventListener('DOMContentLoaded', () => {
+  allEvents = DB.getAll('policies').filter(e => e.status === 'active' && e.approved === 'true');
+
+  // pre-select category from URL
+  const urlCat = new URLSearchParams(location.search).get('cat');
+  if (urlCat) { activeCat = urlCat; document.querySelectorAll('.chip').forEach(c => { c.classList.toggle('active', c.dataset.cat === urlCat); }); }
+
+  render();
+
+  document.getElementById('searchInput').addEventListener('input', render);
+  document.getElementById('filterChips').addEventListener('click', e => {
+    if (!e.target.classList.contains('chip')) return;
+    document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+    e.target.classList.add('active');
+    activeCat = e.target.dataset.cat;
+    render();
+  });
+});
+
+function render() {
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  let list = allEvents.filter(e => {
+    const matchCat = activeCat === 'All' || e.category === activeCat;
+    const matchQ = !q || e.title.toLowerCase().includes(q) || e.description.toLowerCase().includes(q) || e.venue.toLowerCase().includes(q);
+    return matchCat && matchQ;
+  });
+  const grid = document.getElementById('eventsGrid');
+  const empty = document.getElementById('emptyState');
+  grid.innerHTML = list.map(e => buildEventCard(e)).join('');
+  empty.style.display = list.length ? 'none' : 'block';
+}
+</script>
+</body></html>
