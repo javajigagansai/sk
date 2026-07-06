@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javaji Silks | Premium Kanchipuram Silk</title>
+  <meta name="description" content="Timeless Elegance Woven in Every Thread. Authentic Handwoven Kanchipuram Silk Sarees Crafted for Generations.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Icons (FontAwesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+  
+  <!-- Spinner Loader -->
+  <div id="global-loader" class="loader-container">
+    <img src="logo.png" alt="Javaji Silks Logo" class="loader-logo-img">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- MAIN APPLICATION VIEW -->
+  <div id="main-view">
+    
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+      <p>Complimentary Shipping Worldwide on Orders Above ₹1,00,000 | Silk Mark Certified Sarees</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="glass-nav">
+      <div class="nav-container">
+        <a href="#/" class="brand">
+          <img src="logo.png" alt="Javaji Silks Logo" class="brand-logo">
+          <span>Javaji Silks</span>
+        </a>
+        
+        <ul class="nav-links">
+          <li><a href="#/">Home</a></li>
+          <li><a href="#/collections">Collections</a></li>
+          <li><a href="about.html">Our Heritage</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+        
+        <div class="nav-icons">
+          <button id="nav-search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+          <button id="nav-wishlist-btn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
+          <button id="nav-cart-btn" aria-label="Cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-badge" class="cart-badge hidden">0</span>
+          </button>
+          <button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+          <a href="login.html" id="admin-login-btn" class="nav-login-txt-btn btn btn-outline-gold" style="padding: 0.4rem 1rem; font-size: 0.75rem; border-color: var(--c-gold); color: var(--c-gold); text-decoration: none; border-radius: 4px; display: inline-flex; align-items: center; gap: 5px; font-family: var(--font-btn); letter-spacing: 1px; text-transform: uppercase;">
+            <i class="fas fa-sign-in-alt"></i> Login / Register
+          </a>
+          
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Sidebar Menu -->
+    <div class="mobile-sidebar">
+      <div class="sidebar-close"><i class="fas fa-times"></i></div>
+      <ul class="mobile-links">
+        <li><a href="#/">Home</a></li>
+        <li><a href="#/collections">Collections</a></li>
+        <li><a href="#/about">Our Heritage</a></li>
+        <li><a href="#/contact">Contact</a></li>
+        <li><a href="login.html">Login / Register</a></li>
+      </ul>
+    </div>
+
+    <!-- ================= STOREFRONT VIEWS ================= -->
+    <div id="main-content-container">
+
+      <!-- 1. HOME VIEW -->
+      <div id="page-home" class="storefront-page">
+        <!-- Hero Section -->
+        <header id="home" class="hero">
+          <div class="hero-overlay"></div>
+          <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+            <img src="logo.png" alt="Javaji Silks Emblem" class="hero-emblem-logo">
+            <h1 class="hero-headline">Timeless Weaves.<br>Eternal Beauty.</h1>
+            <p class="hero-subheadline">Authentic Handwoven Kanchipuram Silk Sarees Crafted for Generations.</p>
+            <div class="hero-actions">
+              <a href="#/collections" class="btn btn-primary">Explore Collection</a>
+              <a href="#/contact" class="btn btn-outline">Contact Us</a>
+            </div>
+          </div>
+          <div class="floating-silk silk-1"></div>
+          <div class="floating-silk silk-2"></div>
+        </header>
+
+        <!-- Featured Collections -->
+        <section id="collections" class="section bg-primary-light">
+          <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+              <h2>Featured Collections</h2>
+              <div class="divider"></div>
+            </div>
+            
+            <div class="collections-grid">
+              <div class="collection-card" data-aos="fade-up" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=600&h=800&q=80" alt="Bridal Collection" loading="lazy">
+                <div class="card-content">
+                  <h3>Bridal Collection</h3>
+                  <p>For the most important day of your life.</p>
+                  <a href="#/collections?category=Bridal" class="btn btn-primary">Shop Now</a>
+                </div>
+              </div>
+              <div class="collection-card" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&h=800&q=80" alt="Pure Zari Collection" loading="lazy">
+                <div class="card-content">
+                  <h3>Pure Zari Collection</h3>
+                  <p>Woven with authentic gold threads.</p>
+                  <a href="#/collections?category=Traditional" class="btn btn-primary">Shop Now</a>
+                </div>
+              </div>
+              <div class="collection-card" data-aos="fade-up" data-aos-delay="300">
+                <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=600&h=800&q=80" alt="Soft Silk Collection" loading="lazy">
+                <div class="card-content">
+                  <h3>Soft Silk Collection</h3>
+                  <p>Lightweight elegance for every day.</p>
+                  <a href="#/collections?category=Party Wear" class="btn btn-primary">Shop Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section id="bestsellers" class="section">
+          <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+              <h2>Best Sellers</h2>
+              <div class="divider"></div>
+            </div>
+            
+            <div class="product-grid" id="product-grid">
+               <!-- Rendered via JS dynamically -->
+            </div>
+        </section>
+
+        <!-- Silk History & Saree Varieties Section -->
+        <section class="section bg-light-maroon-grain" style="background: rgba(74, 14, 23, 0.03); padding: 5rem 0;">
+          <div class="container">
+            <div class="section-header text-center" data-aos="fade-up" style="margin-bottom: 3.5rem;">
+              <h2 style="font-family: var(--font-heading); color: var(--c-maroon); font-size: 2.8rem; margin-bottom: 0.5rem;">The History &amp; Types of Silk Sarees</h2>
+              <div class="divider" style="margin: 1rem auto; width: 80px; height: 3px; background: var(--c-gold);"></div>
+              <p class="text-muted" style="max-width: 600px; margin: 0 auto;">Preserving centuries of weaving tradition and heritage. Learn about the legendary weaves of South India.</p>
+            </div>
+
+            <div class="grid grid-4" style="gap: 2rem;">
+              <div class="glass-card text-center" data-aos="fade-up" style="padding: 2rem 1.5rem; border: 1px solid rgba(200,155,60,0.15); border-radius: 8px; transition: transform 0.3s; background:#fff;">
+                <i class="fas fa-crown" style="font-size: 2rem; color: var(--c-gold); margin-bottom: 1.2rem;"></i>
+                <h4 style="font-family: var(--font-heading); font-size: 1.25rem; color: var(--c-maroon); margin-bottom: 0.8rem;">Kanchipuram Silk</h4>
+                <p style="font-size: 0.88rem; color: var(--c-gray); line-height: 1.6; margin-bottom: 1rem;">Famous for heavy mulberry silk and wide borders woven with gold thread zari. Crafted in Tamil Nadu.</p>
+                <a href="about.html" class="gold-link" style="font-size: 0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color: var(--c-gold); text-decoration: underline;">Read Details</a>
+              </div>
+
+              <div class="glass-card text-center" data-aos="fade-up" data-aos-delay="100" style="padding: 2rem 1.5rem; border: 1px solid rgba(200,155,60,0.15); border-radius: 8px; transition: transform 0.3s; background:#fff;">
+                <i class="fas fa-scroll" style="font-size: 2rem; color: var(--c-gold); margin-bottom: 1.2rem;"></i>
+                <h4 style="font-family: var(--font-heading); font-size: 1.25rem; color: var(--c-maroon); margin-bottom: 0.8rem;">Banarasi Brocade</h4>
+                <p style="font-size: 0.88rem; color: var(--c-gray); line-height: 1.6; margin-bottom: 1rem;">Intricate patterns woven in Varanasi, displaying floral designs and Mughal-inspired gold and silver thread brocades.</p>
+                <a href="about.html" class="gold-link" style="font-size: 0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color: var(--c-gold); text-decoration: underline;">Read Details</a>
+              </div>
+
+              <div class="glass-card text-center" data-aos="fade-up" data-aos-delay="200" style="padding: 2rem 1.5rem; border: 1px solid rgba(200,155,60,0.15); border-radius: 8px; transition: transform 0.3s; background:#fff;">
+                <i class="fas fa-feather-alt" style="font-size: 2rem; color: var(--c-gold); margin-bottom: 1.2rem;"></i>
+                <h4 style="font-family: var(--font-heading); font-size: 1.25rem; color: var(--c-maroon); margin-bottom: 0.8rem;">Mysore Silk</h4>
+                <p style="font-size: 0.88rem; color: var(--c-gray); line-height: 1.6; margin-bottom: 1rem;">Extraordinarily soft, fluid, and lightweight drape with clean borders and minimalist traditional charms.</p>
+                <a href="about.html" class="gold-link" style="font-size: 0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color: var(--c-gold); text-decoration: underline;">Read Details</a>
+              </div>
+
+              <div class="glass-card text-center" data-aos="fade-up" data-aos-delay="300" style="padding: 2rem 1.5rem; border: 1px solid rgba(200,155,60,0.15); border-radius: 8px; transition: transform 0.3s; background:#fff;">
+                <i class="fas fa-leaf" style="font-size: 2rem; color: var(--c-gold); margin-bottom: 1.2rem;"></i>
+                <h4 style="font-family: var(--font-heading); font-size: 1.25rem; color: var(--c-maroon); margin-bottom: 0.8rem;">Soft Silk &amp; Organza</h4>
+                <p style="font-size: 0.88rem; color: var(--c-gray); line-height: 1.6; margin-bottom: 1rem;">Modern sheer drapes, lightweight soft silk weaves for effortless daily traditional wearing comfort.</p>
+                <a href="about.html" class="gold-link" style="font-size: 0.85rem; font-weight:600; text-transform:uppercase; letter-spacing:1px; color: var(--c-gold); text-decoration: underline;">Read Details</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Heritage Section -->
+        <section id="heritage" class="heritage-section">
+          <div class="heritage-overlay"></div>
+          <div class="container">
+            <div class="heritage-content" data-aos="fade-right">
+              <h2>Our Legacy of Silk</h2>
+              <div class="divider left"></div>
+              <p>Rooted in the ancient temple town of Kanchipuram, Javaji Silks has been preserving the art of traditional silk weaving for over three decades.</p>
+              
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <h5>1995</h5>
+                  <p>Founded our first weaving cooperative.</p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <h5>2008</h5>
+                  <p>Expanded to 5 flagship stores across South India.</p>
+                </div>
+                <div class="timeline-item">
+                  <div class="timeline-dot"></div>
+                  <h5>2026</h5>
+                  <p>Launching our global digital boutique.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="section video-section">
+          <div class="container text-center" data-aos="fade-up">
+            <h2>The Art of Weaving</h2>
+            <div class="divider"></div>
+            <div class="video-container" style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%; border-radius:8px; box-shadow:var(--shadow-md); border:2px solid var(--c-gold);">
+              <iframe src="https://www.youtube.com/embed/5F9R8v73j2M?autoplay=0&amp;mute=1&amp;loop=1&amp;playlist=5F9R8v73j2M" title="The Art of Kanchipuram Silk Weaving" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"></iframe>
+            </div>
+          </div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="section bg-primary-light">
+          <div class="container">
+            <div class="stats-grid">
+              <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                <span class="stat-number" data-target="50000">0</span><span class="stat-plus">+</span>
+                <p>Happy Customers</p>
+              </div>
+              <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                <span class="stat-number" data-target="30">0</span><span class="stat-plus">+</span>
+                <p>Years of Excellence</p>
+              </div>
+              <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                <span class="stat-number" data-target="250000">0</span><span class="stat-plus">+</span>
+                <p>Sarees Sold</p>
+              </div>
+              <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                <span class="stat-number" data-target="1200">0</span><span class="stat-plus">+</span>
+                <p>Designs Available</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section">
+          <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+              <h2>What Our Clients Say</h2>
+              <div class="divider"></div>
+            </div>
+            
+            <div class="swiper testimonial-swiper" data-aos="fade-up">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="testimonial-card">
+                    <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"The bridal saree I purchased was absolutely breathtaking. The quality of the zari and the richness of the silk is unmatched. Highly recommend Javaji Silks!"</p>
+                    <div class="client-info">
+                      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Client">
+                      <div>
+                        <h5>Ananya Reddy</h5>
+                        <span>Hyderabad</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="testimonial-card">
+                    <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Ordered online and the saree was delivered to the US within a week. It looks exactly like the pictures, if not better. Pure luxury."</p>
+                    <div class="client-info">
+                      <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Client">
+                      <div>
+                        <h5>Meera Sharma</h5>
+                        <span>New York, USA</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="testimonial-card">
+                    <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"The staff at the Jayanagar branch was incredibly helpful. They helped me find the perfect Kanjivaram for my daughter's wedding."</p>
+                    <div class="client-info">
+                      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client">
+                      <div>
+                        <h5>Ramesh Iyer</h5>
+                        <span>Bengaluru</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section bg-primary-light">
+          <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+              <h2>Style Gallery</h2>
+              <div class="divider"></div>
+            </div>
+            
+            <div class="masonry-grid" data-aos="fade-up">
+              <div class="masonry-item"><img src="https://images.unsplash.com/photo-1610030469668-93535c17b6b3?auto=format&fit=crop&w=400&h=600&q=80" alt="Gallery"></div>
+              <div class="masonry-item"><img src="https://images.unsplash.com/photo-1608748010899-18f300247112?auto=format&fit=crop&w=400&h=400&q=80" alt="Gallery"></div>
+              <div class="masonry-item"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=400&h=700&q=80" alt="Gallery"></div>
+              <div class="masonry-item"><img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=400&h=500&q=80" alt="Gallery"></div>
+              <div class="masonry-item"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=400&h=600&q=80" alt="Gallery"></div>
+              <div class="masonry-item"><img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=400&h=450&q=80" alt="Gallery"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ & AI Stylist -->
+        <section class="section">
+          <div class="container">
+            <div class="faq-ai-grid">
+              <div class="faq-container" data-aos="fade-right">
+                <h2>Frequently Asked Questions</h2>
+                <div class="divider left"></div>
+                
+                <div class="accordion">
+                  <div class="accordion-item">
+                    <button class="accordion-header">Is the silk 100% pure? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content"><p>Yes, all our sarees come with a certified Silk Mark tag ensuring 100% pure Kanchipuram silk.</p></div>
+                  </div>
+                  <div class="accordion-item">
+                    <button class="accordion-header">What is your return policy? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content"><p>We accept returns within 7 days of delivery, provided the saree is unworn, unwashed, and the fall/peco is not done.</p></div>
+                  </div>
+                  <div class="accordion-item">
+                    <button class="accordion-header">Do you handle international shipping? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content"><p>Yes, we ship globally using premium courier partners like DHL and FedEx with tracking provided.</p></div>
+                  </div>
+                  <div class="accordion-item">
+                    <button class="accordion-header">How should I care for my silk saree? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content"><p>Dry clean only. Store them wrapped in a soft muslin cloth in a cool, dry place.</p></div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="ai-teaser" data-aos="fade-left">
+                <div class="ai-card glass-card">
+                  <i class="fas fa-magic ai-icon"></i>
+                  <h3>AI Saree Stylist</h3>
+                  <p>Upload a photo of your jewelry or specify your favorite colors, and our AI will recommend the perfect Kanjivaram match for you.</p>
+                  <button class="btn btn-primary" id="ai-stylist-btn">Try Now (Beta)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section bg-primary-light">
+          <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+              <h2>Contact Us</h2>
+              <div class="divider"></div>
+            </div>
+            
+            <div class="contact-grid">
+              <div class="contact-info" data-aos="fade-right">
+                <div class="info-item">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <div>
+                    <h4>Flagship Store Address</h4>
+                    <p>Road No. 36, Jubilee Hills, Hyderabad, India &amp; 123 Heritage Weavers Lane, Kanchipuram</p>
+                  </div>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-phone-alt"></i>
+                  <div>
+                    <h4>Phone &amp; WhatsApp</h4>
+                    <p>+91 98765 43210 (Sales) | +91 98765 43211 (WhatsApp Support)</p>
+                  </div>
+                </div>
+                <div class="info-item">
+                  <i class="fas fa-envelope"></i>
+                  <div>
+                    <h4>Email &amp; Work Hours</h4>
+                    <p>support@javajisilks.com | Mon-Sat: 10:00 AM - 08:00 PM</p>
+                  </div>
+                </div>
+                <div class="map-placeholder">
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.7412242137943!2d78.4069848148777!3d17.42422758805727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90d7924d5555%3A0xe10438cf942fc0fc!2sJubilee%20Hills%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+              </div>
+
+              <div class="contact-form-wrapper glass-card" data-aos="fade-left">
+                <h3>Send us a Message</h3>
+                <form id="contact-form-el">
+                  <div class="form-group luxury-input-group">
+                    <input type="text" id="contact-name" placeholder="Full Name" required>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <input type="email" id="contact-email" placeholder="Email Address" required>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <input type="text" id="contact-subject" placeholder="Subject">
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <textarea id="contact-message" rows="5" placeholder="Your Message" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 2. SHOP / COLLECTIONS VIEW -->
+      <div id="page-collections" class="storefront-page hidden">
+        <section class="section">
+          <div class="container">
+            <div class="breadcrumbs">
+              <a href="#/">Home</a> &gt; <span>Collections</span>
+            </div>
+            <div class="shop-layout">
+              <aside class="shop-sidebar glass-card">
+                <h3>Filters</h3>
+                <div class="filter-group">
+                  <h4>Category</h4>
+                  <label class="filter-checkbox"><input type="checkbox" class="filter-cat" value="Bridal"> Bridal Collection</label>
+                  <label class="filter-checkbox"><input type="checkbox" class="filter-cat" value="Traditional"> Traditional Zari</label>
+                  <label class="filter-checkbox"><input type="checkbox" class="filter-cat" value="Party Wear"> Soft Silks</label>
+                </div>
+                <div class="filter-group">
+                  <h4>Max Price</h4>
+                  <input type="range" id="price-range" min="5000" max="50000" step="1000" value="50000">
+                  <div class="price-labels">
+                    <span>₹5,000</span>
+                    <span id="price-max-label">₹50,000</span>
+                  </div>
+                </div>
+                <div class="filter-group">
+                  <h4>Availability</h4>
+                  <label class="filter-checkbox"><input type="checkbox" id="filter-stock"> In Stock Only</label>
+                </div>
+                <button id="reset-filters-btn" class="btn btn-outline-gold btn-full">Reset Filters</button>
+              </aside>
+              
+              <div class="shop-content">
+                <div class="shop-header">
+                  <p><span id="product-count">0</span> Saree Designs Available</p>
+                  <div class="sort-selector">
+                    <label for="sort-by">Sort By:</label>
+                    <select id="sort-by">
+                      <option value="popular">Popularity</option>
+                      <option value="price-asc">Price: Low to High</option>
+                      <option value="price-desc">Price: High to Low</option>
+                      <option value="rating">Rating</option>
+                    </select>
+                  </div>
+                </div>
+                <!-- Skeleton Loader Container -->
+                <div id="shop-skeleton-loader" class="product-grid hidden">
+                  <div class="skeleton-card"><div class="skeleton-img"></div><div class="skeleton-text"></div><div class="skeleton-text short"></div></div>
+                  <div class="skeleton-card"><div class="skeleton-img"></div><div class="skeleton-text"></div><div class="skeleton-text short"></div></div>
+                  <div class="skeleton-card"><div class="skeleton-img"></div><div class="skeleton-text"></div><div class="skeleton-text short"></div></div>
+                </div>
+                <div class="product-grid" id="collections-product-grid">
+                  <!-- Rendered dynamically -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 3. PRODUCT DETAILS VIEW -->
+      <div id="page-product-detail" class="storefront-page hidden">
+        <section class="section">
+          <div class="container">
+            <div class="breadcrumbs" id="detail-breadcrumbs">
+              <a href="#/">Home</a> &gt; <a href="#/collections">Collections</a> &gt; <span id="detail-breadcrumb-active">Saree Masterpiece</span>
+            </div>
+            
+            <div class="product-detail-layout">
+              <div class="product-gallery">
+                <div class="main-image-container glass-card">
+                  <img id="detail-main-img" src="" alt="Saree Detail" class="zoomable-image">
+                  <div class="zoom-lens" id="zoom-lens"></div>
+                  <div class="zoom-result" id="zoom-result"></div>
+                </div>
+                <div class="thumbnail-images" id="detail-thumbnails">
+                  <!-- Thumbnails populated dynamically -->
+                </div>
+              </div>
+              
+              <div class="product-meta-panel">
+                <h1 id="detail-title">Saree Name</h1>
+                <div class="rating-container">
+                  <div class="rating" id="detail-rating"></div>
+                  <a href="#reviews" class="review-scroll-link" id="review-link-anchor">Read Reviews</a>
+                </div>
+                
+                <div class="detail-price-box">
+                  <span class="old-price" id="detail-old-price"></span>
+                  <span class="new-price" id="detail-price"></span>
+                </div>
+                
+                <p class="product-availability">Availability: <span id="detail-stock-status"></span></p>
+                
+                <div class="action-buttons-group">
+                  <button id="detail-add-to-cart" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Add to Bag</button>
+                  <button id="detail-buy-now" class="btn btn-luxury-gradient">Buy Now</button>
+                  <button id="detail-wishlist" class="btn btn-outline-gold" title="Add to Wishlist"><i class="far fa-heart"></i> Wishlist</button>
+                  <button id="detail-compare" class="btn btn-outline-gold" title="Compare"><i class="fas fa-exchange-alt"></i> Compare</button>
+                </div>
+
+                <div class="share-box mt-2">
+                  <span>Share:</span>
+                  <button id="share-wa" class="btn-share"><i class="fab fa-whatsapp"></i></button>
+                  <button id="share-fb" class="btn-share"><i class="fab fa-facebook-f"></i></button>
+                  <button id="share-link" class="btn-share"><i class="fas fa-link"></i></button>
+                  <span id="share-copied" class="share-toast hidden">Link Copied!</span>
+                </div>
+
+                <div class="detail-tabs mt-3">
+                  <div class="tab-headers">
+                    <button class="tab-hdr active" data-tab-content="tab-desc">Description</button>
+                    <button class="tab-hdr" data-tab-content="tab-specs">Specifications</button>
+                    <button class="tab-hdr" data-tab-content="tab-care">Material &amp; Care</button>
+                    <button class="tab-hdr" data-tab-content="tab-ship">Shipping</button>
+                  </div>
+                  <div class="tab-body">
+                    <div id="tab-desc" class="tab-pane active">
+                      <p id="detail-desc-long">Woven in Kanchipuram, this authentic pure silk saree features rich zari embroidery and timeless borders designed for royal styling.</p>
+                    </div>
+                    <div id="tab-specs" class="tab-pane">
+                      <table class="specs-table">
+                        <tr><th>SKU</th><td id="spec-sku"></td></tr>
+                        <tr><th>Material</th><td>100% Pure Mulberry Silk</td></tr>
+                        <tr><th>Zari Type</th><td>Authentic Pure Gold &amp; Silver Threadwork</td></tr>
+                        <tr><th>Certificates</th><td>Silk Mark Certified Guarantee Included</td></tr>
+                        <tr><th>Weave Time</th><td>20-25 Days Handloom Weave</td></tr>
+                      </table>
+                    </div>
+                    <div id="tab-care" class="tab-pane">
+                      <p>Dry clean only. Store wrapped flat in cotton fabrics. Direct exposure to intense moisture or heat may damage gold threads.</p>
+                    </div>
+                    <div id="tab-ship" class="tab-pane">
+                      <p>Insured courier service worldwide. Indian transit delivery takes 3-5 days. International transit takes 7-10 days.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Customer Reviews -->
+            <div id="reviews" class="reviews-section mt-4">
+              <h3>Customer Reviews &amp; Ratings</h3>
+              <div class="reviews-summary-card glass-card">
+                <div class="summary-score">
+                  <h2 id="summary-avg-rating">4.8</h2>
+                  <div class="rating" id="summary-avg-stars"></div>
+                  <p>Based on <span id="summary-total-reviews">0</span> reviews</p>
+                </div>
+                <button id="write-review-btn" class="btn btn-outline-gold">Write a Review</button>
+              </div>
+
+              <!-- Submit Review Form -->
+              <div id="write-review-form-container" class="glass-card hidden mt-2">
+                <h4>Write a Review</h4>
+                <form id="write-review-form" class="luxury-form">
+                  <div class="form-group luxury-input-group">
+                    <label>Your Name</label>
+                    <input type="text" id="review-name" required>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <label>Rating</label>
+                    <div class="star-rating-input" id="review-stars-input">
+                      <i class="far fa-star" data-rating="1"></i>
+                      <i class="far fa-star" data-rating="2"></i>
+                      <i class="far fa-star" data-rating="3"></i>
+                      <i class="far fa-star" data-rating="4"></i>
+                      <i class="far fa-star" data-rating="5"></i>
+                    </div>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <label>Review Comment</label>
+                    <textarea id="review-text" rows="4" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-primary">Submit Review</button>
+                </form>
+              </div>
+
+              <div class="reviews-list mt-2" id="reviews-list-container">
+                <!-- Reviews populate here -->
+              </div>
+            </div>
+
+            <!-- Related Items -->
+            <div class="related-products mt-4">
+              <h3>Related Saree Masterpieces</h3>
+              <div class="divider left"></div>
+              <div class="product-grid" id="related-product-grid">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <!-- Recently Viewed -->
+            <div class="recently-viewed-section mt-4">
+              <h3>Recently Viewed Products</h3>
+              <div class="divider left"></div>
+              <div class="product-grid" id="recently-viewed-grid">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 4. POLICIES VIEW -->
+      <div id="page-policies" class="storefront-page hidden">
+        <section class="section">
+          <div class="container">
+            <h2 id="policy-page-title">Policy Title</h2>
+            <div class="divider left"></div>
+            <div class="policy-content glass-card mt-2" id="policy-page-content">
+              <!-- Content injected in JS -->
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 5. SHOPPING CART VIEW -->
+      <div id="page-cart" class="storefront-page hidden">
+        <section class="section">
+          <div class="container">
+            <h2>Your Shopping Bag</h2>
+            <div class="divider left"></div>
+            <div class="cart-page-layout">
+              <div class="cart-page-items" id="cart-page-list">
+                <!-- Cart items rendered -->
+              </div>
+              <div class="cart-page-summary glass-card">
+                <h3>Order Summary</h3>
+                <div class="summary-row"><span>Bag Subtotal:</span><span id="cart-page-subtotal">₹ 0</span></div>
+                <div class="summary-row"><span>GST (18% Included):</span><span id="cart-page-gst">₹ 0</span></div>
+                <div class="summary-row"><span>Delivery Charges:</span><span class="text-success">FREE</span></div>
+                <hr>
+                <div class="summary-row grand-total"><span>Grand Total:</span><span id="cart-page-total">₹ 0</span></div>
+                <button id="cart-page-checkout-btn" class="btn btn-primary btn-full mt-2">Proceed to Checkout</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 6. CHECKOUT VIEW -->
+      <div id="page-checkout" class="storefront-page hidden">
+        <section class="section">
+          <div class="container">
+            <h2>Luxury Checkout</h2>
+            <div class="divider left"></div>
+            <div class="checkout-page-layout">
+              <div class="checkout-steps-form">
+                <form id="checkout-page-form" class="luxury-form">
+                  <div class="checkout-step" id="step-1">
+                    <h3>1. Delivery Address</h3>
+                    <div class="form-group luxury-input-group">
+                      <label>Full Name</label>
+                      <input type="text" id="checkout-page-name" required>
+                    </div>
+                    <div class="form-group luxury-input-group">
+                      <label>Phone Number</label>
+                      <input type="tel" id="checkout-page-phone" required>
+                    </div>
+                    <div class="form-group luxury-input-group">
+                      <label>Shipping Address</label>
+                      <textarea id="checkout-page-address" rows="3" required></textarea>
+                    </div>
+                    <div class="form-row">
+                      <div class="form-group luxury-input-group">
+                        <label>City</label>
+                        <input type="text" id="checkout-page-city" required>
+                      </div>
+                      <div class="form-group luxury-input-group">
+                        <label>PIN Code</label>
+                        <input type="text" id="checkout-page-pincode" required>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="checkout-step mt-3" id="step-2">
+                    <h3>2. Secured Payment</h3>
+                    <p class="text-muted text-sm mb-1"><i class="fas fa-lock"></i> All transactions are secure and encrypted.</p>
+                    <div class="form-group luxury-input-group">
+                      <label>Card Number</label>
+                      <input type="text" id="checkout-card-num" placeholder="4111 1111 1111 1111" required>
+                    </div>
+                    <div class="form-row">
+                      <div class="form-group luxury-input-group">
+                        <label>Expiry Date</label>
+                        <input type="text" placeholder="MM/YY" required>
+                      </div>
+                      <div class="form-group luxury-input-group">
+                        <label>CVV</label>
+                        <input type="password" placeholder="•••" required>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <button type="submit" class="btn btn-luxury-gradient btn-full mt-3">Confirm Order &amp; Pay <span id="checkout-page-total-btn">₹ 0</span></button>
+                </form>
+              </div>
+              <div class="checkout-order-summary glass-card" id="checkout-summary-items">
+                <!-- Dynamically populated summaries -->
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 7. WISHLIST VIEW -->
+      <div id="page-wishlist" class="storefront-page hidden">
+        <section class="section">
+          <div class="container">
+            <h2>My Luxury Wishlist</h2>
+            <div class="divider left"></div>
+            <div class="wishlist-grid" id="wishlist-items-grid">
+              <!-- Wishlist items dynamically populated -->
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 8. ABOUT VIEW -->
+      <div id="page-about" class="storefront-page hidden">
+        <section class="section">
+          <div class="container">
+            <h2>Our Heritage &amp; Handlooms</h2>
+            <div class="divider left"></div>
+            <div class="heritage-detail-grid">
+              <div>
+                <p>For decades, Javaji Silks has championed the legacy of authentic Kanchipuram silk weaving. Operating out of the sacred temple town, we maintain direct partnerships with over 200 master weavers to preserve this heritage art.</p>
+                <p>Each saree represents a generational store of knowledge, woven in natural Mulberry silk and decorated with genuine gold/silver thread zariwork.</p>
+              </div>
+              <img src="https://images.unsplash.com/photo-1536700504445-5645719bd1a6?auto=format&fit=crop&w=800&h=500&q=80" alt="Weaving loom close up" class="rounded shadow">
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 9. CONTACT VIEW -->
+      <div id="page-contact-stand" class="storefront-page hidden">
+        <!-- Reuses Contact block dynamically or mirrors contact section -->
+      </div>
+
+      <!-- 10. 404 VIEW -->
+      <div id="page-404" class="storefront-page hidden">
+        <section class="section text-center">
+          <div class="container">
+            <h1 style="font-size: 8rem; color: var(--c-maroon); font-family: var(--font-heading);">404</h1>
+            <h2>Elegance Misplaced</h2>
+            <p class="mb-3">The collection or weave you are looking for does not exist or has been archived.</p>
+            <a href="#/" class="btn btn-primary">Return to Storefront</a>
+          </div>
+        </section>
+      </div>
+
+    </div>
+    <!-- ================= END OF STOREFRONT VIEWS ================= -->
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo-container">
+              <img src="logo.png" alt="Javaji Silks Logo" class="footer-logo">
+              <h2>Javaji Silks</h2>
+            </div>
+            <p>The epitome of Kanchipuram silk craftsmanship. Delivering luxury, tradition, and elegance worldwide.</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#/">Home</a></li>
+              <li><a href="#/collections">Collections</a></li>
+              <li><a href="#/about">Our Heritage</a></li>
+              <li><a href="#/contact">Contact Us</a></li>
+              <li><a href="login.html" id="footer-admin-link">Boutique Portals</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-links">
+            <h4>Policies</h4>
+            <ul>
+              <li><a href="#/policies/shipping">Shipping Policy</a></li>
+              <li><a href="#/policies/return">Return &amp; Refund</a></li>
+              <li><a href="#/policies/privacy">Privacy Policy</a></li>
+              <li><a href="#/policies/terms">Terms of Service</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-newsletter">
+            <h4>Newsletter</h4>
+            <p>Subscribe for exclusive updates and offers.</p>
+            <form class="newsletter-form" id="storefront-newsletter">
+              <input type="email" placeholder="Email Address" required>
+              <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+        
+        <div class="footer-bottom">
+          <p>&copy; 2026 Javaji Silks. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/919876543211?text=Hello%20Javaji%20Silks,%20I'm%20interested%20in%20your%20luxury%20collections." class="float-whatsapp" target="_blank" title="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <button id="back-to-top" class="back-to-top" title="Back to Top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- Search Overlay -->
+    <div id="search-overlay" class="search-overlay hidden">
+      <div class="search-container">
+        <button id="close-search-btn" class="close-btn"><i class="fas fa-times"></i></button>
+        <input type="text" id="search-input" placeholder="Search Kanchipuram silk, colors, collections..." autocomplete="off">
+        <div id="search-results" class="search-results"></div>
+      </div>
+    </div>
+
+    <!-- Cart Sidebar Drawer -->
+    <div id="cart-sidebar" class="cart-sidebar">
+      <div class="cart-header">
+        <h3>Your Shopping Bag</h3>
+        <button id="close-cart-btn" class="close-btn"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="cart-items" id="cart-items-container">
+        <!-- Rendered via JS -->
+      </div>
+      <div class="cart-footer">
+        <div class="cart-summary">
+          <span>Subtotal:</span>
+          <span id="cart-subtotal">₹ 0</span>
+        </div>
+        <button id="checkout-btn" class="btn btn-primary btn-full">Proceed to Checkout</button>
+      </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay hidden"></div>
+
+    <!-- Live Chat Stylist UI -->
+    <div class="live-chat-widget">
+      <button id="live-chat-toggle" class="chat-toggle-btn" title="Chat with Stylist">
+        <i class="fas fa-comment-alt"></i>
+      </button>
+      <div id="chat-window" class="chat-window hidden">
+        <div class="chat-header">
+          <div class="stylist-info">
+            <img src="https://ui-avatars.com/api/?name=JS+Stylist&background=4A0E17&color=fff" alt="Stylist">
+            <div>
+              <h4>Stylist Consultation</h4>
+              <span>Online &bull; Representative</span>
+            </div>
+          </div>
+          <button id="close-chat-btn-widget" class="close-chat"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chat-messages" id="chat-messages-container">
+          <div class="chat-bubble bot">
+            <p>Namaste! I am your personal Javaji Silks stylist. How may I assist you in selecting your luxury saree today?</p>
+            <span class="chat-time">Now</span>
+          </div>
+        </div>
+        <form id="chat-input-form" class="chat-footer-form">
+          <input type="text" id="chat-input" placeholder="Ask about styling, material, borders..." required autocomplete="off">
+          <button type="submit"><i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Compare Products Tray -->
+    <div id="compare-tray" class="compare-tray hidden">
+      <div class="compare-tray-content">
+        <span>Compare (<span id="compare-tray-count">0</span>/2)</span>
+        <div class="compare-tray-items" id="compare-tray-items"></div>
+        <button id="compare-now-btn" class="btn btn-primary btn-sm">Compare Now</button>
+        <button id="clear-compare-btn" class="btn btn-outline-gold btn-sm">Clear</button>
+      </div>
+    </div>
+
+    <!-- Compare Modal Dialog -->
+    <div id="compare-modal" class="compare-modal hidden">
+      <div class="compare-modal-content glass-card">
+        <button id="close-compare-modal" class="close-btn"><i class="fas fa-times"></i></button>
+        <h2>Product Comparison</h2>
+        <div class="compare-table-container">
+          <table class="compare-table">
+            <thead>
+              <tr id="compare-row-images"></tr>
+            </thead>
+            <tbody>
+              <tr id="compare-row-name"></tr>
+              <tr id="compare-row-price"></tr>
+              <tr id="compare-row-category"></tr>
+              <tr id="compare-row-stock"></tr>
+              <tr id="compare-row-rating"></tr>
+              <tr id="compare-row-desc"></tr>
+              <tr id="compare-row-actions"></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div> <!-- /#main-view -->
+
+  <!-- ================= UNIFIED ROLE-BASED DASHBOARD VIEW ================= -->
+  <div id="admin-view" class="admin-wrapper hidden">
+    <div id="admin-dashboard-ui" class="dashboard-layout">
+      <!-- Sidebar Nav -->
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-brand">JS Portal</div>
+        <ul class="sidebar-nav">
+          <li class="active" data-role="all"><a href="#" data-tab="dash-home"><i class="fas fa-home"></i> Dashboard</a></li>
+          <li data-role="admin,manager"><a href="#" data-tab="dash-products"><i class="fas fa-box"></i> Products</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-categories"><i class="fas fa-list"></i> Categories</a></li>
+          <li data-role="admin,manager"><a href="#" data-tab="dash-orders"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-customers"><i class="fas fa-users"></i> Customers</a></li>
+          <li data-role="admin,manager"><a href="#" data-tab="dash-inventory"><i class="fas fa-warehouse"></i> Inventory</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-analytics"><i class="fas fa-chart-line"></i> Analytics</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-coupons"><i class="fas fa-ticket-alt"></i> Coupons</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-banners"><i class="fas fa-image"></i> Banners</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-reviews"><i class="fas fa-star"></i> Reviews</a></li>
+          <li data-role="admin,manager"><a href="#" data-tab="dash-reports"><i class="fas fa-file-alt"></i> Reports</a></li>
+          <li data-role="admin,customer"><a href="#" data-tab="dash-notifications"><i class="fas fa-bell"></i> Alerts</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-users"><i class="fas fa-user-shield"></i> Users</a></li>
+          <li data-role="manager"><a href="#" data-tab="dash-support"><i class="fas fa-headset"></i> Support Inbox</a></li>
+          <li data-role="admin,manager,crm"><a href="#" data-tab="dash-sales-ledger"><i class="fas fa-cash-register"></i> Sales Register (OTC)</a></li>
+          
+          <!-- Customer Specific items -->
+          <li data-role="customer"><a href="#" data-tab="dash-my-orders"><i class="fas fa-shopping-bag"></i> My Orders</a></li>
+          <li data-role="customer"><a href="#" data-tab="dash-my-wishlist"><i class="fas fa-heart"></i> My Wishlist</a></li>
+          <li data-role="customer"><a href="#" data-tab="dash-my-addresses"><i class="fas fa-map-pin"></i> Saved Addresses</a></li>
+          <li data-role="customer"><a href="#" data-tab="dash-my-consultation"><i class="fas fa-calendar-alt"></i> Stylist Consultation</a></li>
+          <li data-role="customer"><a href="#" data-tab="dash-my-rewards"><i class="fas fa-crown"></i> Loyalty Rewards</a></li>
+          <li data-role="customer"><a href="#" data-tab="dash-my-profile"><i class="fas fa-user-edit"></i> Profile Info</a></li>
+          <li data-role="admin"><a href="#" data-tab="dash-settings"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+        <div class="sidebar-footer">
+          <button id="admin-logout" class="btn btn-outline btn-full"><i class="fas fa-sign-out-alt"></i> Logout</button>
+        </div>
+      </aside>
+      
+      <!-- Main Content Panel -->
+      <main class="dashboard-main">
+        <header class="dashboard-header">
+          <h2 id="dashboard-title">Dashboard Overview</h2>
+          <div class="admin-profile" style="display:flex; align-items:center; gap:10px;">
+            <span class="badge badge-gold" id="admin-role-display">Guest</span>
+            <img src="https://ui-avatars.com/api/?name=JS&background=4A0E17&color=fff" id="admin-avatar-display" alt="User">
+            <button id="admin-header-logout" class="btn-action" title="Log Out" style="background:none; border:none; color:var(--c-maroon); font-size:1.25rem; cursor:pointer; padding:5px; display:inline-flex; align-items:center; justify-content:center;"><i class="fas fa-sign-out-alt"></i></button>
+          </div>
+        </header>
+        
+        <div class="dashboard-content">
+          
+          <!-- Tab 1: Dashboard Home Overview (Dynamic cards based on role) -->
+          <div id="dash-home" class="tab-content active">
+            <div class="kpi-grid" id="home-kpi-container">
+              <!-- Rendered via JS dynamically -->
+            </div>
+            
+            <div class="dash-charts-grid" id="dash-charts-section">
+              <div class="dash-panel glass-card">
+                <h3>Revenue Performance</h3>
+                <canvas id="revenueChart" height="220"></canvas>
+              </div>
+              <div class="dash-panel glass-card">
+                <h3>Sales by Saree Category</h3>
+                <canvas id="categoryChart" height="220"></canvas>
+              </div>
+            </div>
+
+            <div class="dash-grid-2">
+              <div class="dash-panel glass-card">
+                <h3>Recent Activity &amp; Orders</h3>
+                <table class="dash-table" id="home-activity-table">
+                  <thead>
+                    <tr><th>Order #</th><th>Customer</th><th>Status</th><th>Amount</th></tr>
+                  </thead>
+                  <tbody><!-- Dynamic in JS --></tbody>
+                </table>
+              </div>
+              
+              <div class="dash-panel glass-card" id="home-system-status">
+                <h3>Quick Alerts &amp; Status</h3>
+                <div class="status-item"><span>Database Integrity</span><span class="text-success">Secured (SSL)</span></div>
+                <div class="status-item"><span>Live Session Protection</span><span class="text-success">Active (Simulated JWT)</span></div>
+                <div class="status-item"><span>Inventory Level Status</span><span class="text-warning" id="status-low-stock">3 items low</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Products -->
+          <div id="dash-products" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <div class="panel-header-row">
+                <h3>Product Inventory Management</h3>
+                <button class="btn btn-primary btn-sm" id="btn-add-product-modal"><i class="fas fa-plus"></i> Add New Product</button>
+              </div>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>SKU</th><th>Product Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="products-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 3: Categories -->
+          <div id="dash-categories" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Saree Categories</h3>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>Category ID</th><th>Category Name</th><th>Sarees Woven</th><th>Status</th></tr>
+                </thead>
+                <tbody id="categories-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 4: Orders -->
+          <div id="dash-orders" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>All Customer Orders</h3>
+              <table class="dash-table expandable-table">
+                <thead>
+                  <tr><th>Order #</th><th>Date</th><th>Customer</th><th>Amount</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="orders-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+            
+            <div class="dash-panel glass-card hidden" id="invoice-detail-view">
+              <button class="btn btn-outline mb-2" id="back-to-invoices">&larr; Back to Orders</button>
+              <div class="invoice-container" id="invoice-detail-content"></div>
+            </div>
+          </div>
+
+          <!-- Tab 5: Customers -->
+          <div id="dash-customers" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Customer Database (CRM)</h3>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>Name</th><th>Email</th><th>Phone</th><th>Orders</th><th>Spent</th></tr>
+                </thead>
+                <tbody id="customers-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 6: Inventory -->
+          <div id="dash-inventory" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Stock Levels &amp; Alerts</h3>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>SKU</th><th>Product Name</th><th>Stock Count</th><th>Threshold Alert</th><th>Restock Order</th></tr>
+                </thead>
+                <tbody id="inventory-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 7: Analytics -->
+          <div id="dash-analytics" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Detailed Sales Analytics &amp; Revenue Trends</h3>
+              <p>Total Revenue generated this cycle has hit positive targets. Direct PDF/Excel report exports are active below.</p>
+              <div class="dash-charts-grid">
+                <div class="dash-panel"><h4>Monthly Visitors</h4><canvas id="visitorChart"></canvas></div>
+                <div class="dash-panel"><h4>Conversion Rates</h4><canvas id="conversionChart"></canvas></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 8: Coupons -->
+          <div id="dash-coupons" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Coupons &amp; Offers</h3>
+              <p>Manage discount codes available for online checkout validation.</p>
+              
+              <!-- Coupon Creator Form -->
+              <form class="luxury-form mb-2" id="coupon-creator-form" style="border-bottom:1px solid rgba(200,155,60,0.2); padding-bottom:1.5rem; margin-bottom:1.5rem;">
+                <h4 style="margin-top:0; color:var(--c-maroon);">Create New Coupon Code</h4>
+                <div class="grid grid-3" style="gap:1rem;">
+                  <div class="form-group luxury-input-group">
+                    <label>Coupon Code</label>
+                    <input type="text" id="new-coupon-code" placeholder="GOLDWEAVE20" required style="text-transform:uppercase;">
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <label>Discount Value</label>
+                    <input type="text" id="new-coupon-discount" placeholder="20% Off" required>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <label>Expiry / Start Date</label>
+                    <input type="date" id="new-coupon-start" required>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary mt-1" style="max-width:200px;">Generate Code</button>
+              </form>
+
+              <table class="dash-table">
+                <thead>
+                  <tr><th>Code</th><th>Discount Value</th><th>Start Date</th><th>Status</th></tr>
+                </thead>
+                <tbody id="coupons-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 9: Banners -->
+          <div id="dash-banners" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Homepage Banners &amp; Slider Settings</h3>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>Slide Image</th><th>Headline</th><th>Button Text</th><th>Status</th></tr>
+                </thead>
+                <tbody id="banners-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 10: Reviews -->
+          <div id="dash-reviews" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Product Reviews Moderation</h3>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>Product SKU</th><th>Customer</th><th>Rating</th><th>Comment</th><th>Status</th><th>Actions</th></tr>
+                </thead>
+                <tbody id="reviews-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 11: Reports -->
+          <div id="dash-reports" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Export Sales &amp; Business Reports</h3>
+              <p>Filter criteria below to export recent order records into CSV files for accounting.</p>
+              <div class="report-filters class-group mb-2">
+                <label>Date Range:</label>
+                <select id="report-date-range">
+                  <option value="all">All-Time History</option>
+                  <option value="month">Current Month</option>
+                  <option value="today">Today's Transactions</option>
+                </select>
+                <button class="btn btn-luxury-gradient" id="btn-export-report"><i class="fas fa-file-export"></i> Download CSV Spreadsheet</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 12: Alerts / Notifications -->
+          <div id="dash-notifications" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>System Announcements &amp; Personal Alerts</h3>
+              <ul class="notification-list" id="notifications-list-container">
+                <!-- Notifications populated in JS -->
+              </ul>
+            </div>
+          </div>
+
+          <!-- Tab 13: User Management -->
+          <div id="dash-users" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>User Accounts &amp; Permissions</h3>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>User Email</th><th>Assigned Role</th><th>Access Privileges</th><th>Status</th></tr>
+                </thead>
+                <tbody id="users-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 14: Support Inbox (Manager Role) -->
+          <div id="dash-support" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Stylist Live Chat Inquiries</h3>
+              <table class="dash-table">
+                <thead>
+                  <tr><th>Client Session</th><th>Latest Message</th><th>Assigned Stylist</th><th>Status</th><th>Respond</th></tr>
+                </thead>
+                <tbody id="support-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab 15: Customer My Orders -->
+          <div id="dash-my-orders" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>My Orders</h3>
+              <table class="dash-table expandable-table">
+                <thead>
+                  <tr><th>Order #</th><th>Date</th><th>Amount</th><th>Status</th><th>Action</th></tr>
+                </thead>
+                <tbody id="my-orders-table-body"><!-- Dynamic in JS --></tbody>
+              </table>
+            </div>
+            
+            <div class="dash-panel glass-card hidden" id="my-order-tracking-view">
+              <button class="btn btn-outline mb-2" id="back-to-my-orders">&larr; Back to History</button>
+              <h3>Delivery Progress Timeline</h3>
+              <div class="tracking-progress-stepper" id="tracking-stepper">
+                <!-- Steppers here -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 16: Customer Wishlist Redirect -->
+          <div id="dash-my-wishlist" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>My Wishlisted Items</h3>
+              <p>You can manage and purchase your wishlisted items directly on the storefront wishlist view.</p>
+              <a href="#/wishlist" class="btn btn-primary">Go to Wishlist &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Tab 17: Customer Saved Addresses -->
+          <div id="dash-my-addresses" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Saved Shipping Addresses</h3>
+              <div class="addresses-list-container" id="addresses-list-container">
+                <!-- Dynamic in JS -->
+              </div>
+              <button class="btn btn-outline-gold mt-2" id="btn-add-address">Add New Address</button>
+            </div>
+          </div>
+
+          <!-- Tab 18: Customer Profile Settings -->
+          <div id="dash-my-profile" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Profile Settings</h3>
+              <form class="luxury-form" id="customer-profile-form">
+                <div class="form-group luxury-input-group">
+                  <label>Full Name</label>
+                  <input type="text" id="cust-profile-name" value="Ananya Reddy">
+                </div>
+                <div class="form-group luxury-input-group">
+                  <label>Email Address</label>
+                  <input type="email" id="cust-profile-email" value="sales@mail.com" readonly>
+                </div>
+                <div class="form-group luxury-input-group">
+                  <label>Mobile Number</label>
+                  <input type="tel" id="cust-profile-phone" value="+91 98765 43210">
+                </div>
+                <div class="form-group luxury-input-group">
+                  <label>Change Password</label>
+                  <input type="password" id="cust-profile-pwd" placeholder="New Password">
+                </div>
+                <button type="submit" class="btn btn-primary mt-1">Save Profile changes</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Tab 13B: Sales Register (OTC) -->
+          <div id="dash-sales-ledger" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Boutique Over-the-Counter (OTC) Sales Register</h3>
+              <p>Record direct in-store purchases here. Pushing a transaction automatically logs the order and deducts SKU inventory levels.</p>
+              <form class="luxury-form" id="sales-register-form">
+                <div class="grid grid-2" style="gap: 1rem;">
+                  <div class="form-group luxury-input-group">
+                    <label>Customer Name</label>
+                    <input type="text" id="ledger-cust-name" placeholder="Ramanujan Murthy" required>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <label>Customer Mobile</label>
+                    <input type="tel" id="ledger-cust-phone" placeholder="+91 98989 89898" required>
+                  </div>
+                </div>
+                <div class="grid grid-3" style="gap: 1rem; margin-top: 1rem;">
+                  <div class="form-group luxury-input-group">
+                    <label>Select Saree SKU</label>
+                    <select id="ledger-saree-sku" style="width:100%; padding:0.85rem; border:1px solid rgba(200,155,60,0.3); border-radius:4px; background:#fff;" required>
+                      <!-- Dynamic options from MOCK_PRODUCTS -->
+                    </select>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <label>Sale Price (₹)</label>
+                    <input type="number" id="ledger-sale-price" placeholder="18500" required>
+                  </div>
+                  <div class="form-group luxury-input-group">
+                    <label>Payment Method</label>
+                    <select id="ledger-pay-mode" style="width:100%; padding:0.85rem; border:1px solid rgba(200,155,60,0.3); border-radius:4px; background:#fff;" required>
+                      <option value="Cash">Cash</option>
+                      <option value="Card (POS)">Card (POS Terminal)</option>
+                      <option value="UPI">UPI Transfer</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary mt-1" style="background:var(--c-maroon); color:#fff; border-color:var(--c-gold);"><i class="fas fa-print"></i> Record Sale &amp; Print Receipt</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Tab 15B: Customer Stylist Consultation -->
+          <div id="dash-my-consultation" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Bespoke Stylist Consultation Booking</h3>
+              <p>Schedule a personal styling session with our luxury design consultants in our heritage boutique or via video call.</p>
+              
+              <div class="grid grid-2" style="gap: 2rem;">
+                <div>
+                  <form class="luxury-form" id="stylist-booking-form">
+                    <div class="form-group luxury-input-group">
+                      <label>Preferred Consultation Date</label>
+                      <input type="date" id="consult-date" required>
+                    </div>
+                    <div class="form-group luxury-input-group">
+                      <label>Preferred Time Slot</label>
+                      <select id="consult-time" style="width:100%; padding:0.85rem; border:1px solid rgba(200,155,60,0.3); border-radius:4px; background:#fff;" required>
+                        <option value="11:00 AM - 12:00 PM">11:00 AM - 12:00 PM (Morning)</option>
+                        <option value="02:00 PM - 03:00 PM">02:00 PM - 03:00 PM (Afternoon)</option>
+                        <option value="05:00 PM - 06:00 PM">05:00 PM - 06:00 PM (Evening)</option>
+                      </select>
+                    </div>
+                    <div class="form-group luxury-input-group">
+                      <label>Saree Preference &amp; Notes</label>
+                      <select id="consult-preference" style="width:100%; padding:0.85rem; border:1px solid rgba(200,155,60,0.3); border-radius:4px; background:#fff;" required>
+                        <option value="Bridal Collection">South Indian Bridal Brocades</option>
+                        <option value="Traditional Zari">Traditional Kanchipuram Zari</option>
+                        <option value="Soft Silk / Lightweight">Soft Silk &amp; Mysore minimal weaves</option>
+                      </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary mt-1">Book Consultation Slot</button>
+                  </form>
+                </div>
+                
+                <div>
+                  <h4>My Stylist Schedule</h4>
+                  <div class="appointments-list" id="my-appointments-list" style="display:flex; flex-direction:column; gap:0.8rem; margin-top:1rem;">
+                    <p class="text-muted" style="font-size:0.9rem;">No stylist sessions booked yet.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 15C: Loyalty Rewards & Coupons -->
+          <div id="dash-my-rewards" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Javaji Silks Royal Loyalty Club</h3>
+              <p>As a valued member, your purchases accumulate heritage loyalty points that can be redeemed for exclusive discount codes.</p>
+              
+              <div class="grid grid-2" style="gap:2rem; margin-top:1.5rem;">
+                <div class="points-balance-card" style="background:var(--c-maroon); color:#fff; padding:2rem; border-radius:8px; border:2px solid var(--c-gold); text-align:center;">
+                  <h4 style="margin:0; font-family:var(--font-heading); letter-spacing:1px; text-transform:uppercase;">Loyalty Tier</h4>
+                  <h2 style="color:var(--c-gold-light); margin:0.5rem 0; font-family:var(--font-heading); font-size:2.2rem;">ROYAL PLATINUM</h2>
+                  <div style="font-size:0.9rem; opacity:0.8; margin-bottom:1.5rem;">Member since 2026</div>
+                  <h4 style="margin:0; text-transform:uppercase; font-size:0.8rem; opacity:0.9;">Available Points</h4>
+                  <h1 id="loyalty-points-display" style="color:var(--c-gold-light); margin:0; font-size:3.5rem;">1,500</h1>
+                </div>
+                
+                <div>
+                  <h4>Redeem Points for Coupons</h4>
+                  <div class="rewards-shop" style="display:flex; flex-direction:column; gap:1rem; margin-top:1rem;">
+                    <div class="reward-item" style="display:flex; justify-content:space-between; align-items:center; padding:1rem; border:1px solid rgba(200,155,60,0.2); border-radius:6px;">
+                      <div>
+                        <strong style="color:var(--c-maroon); font-family:var(--font-heading); font-size:0.95rem;">₹1,500 Off Discount Code</strong><br>
+                        <span class="text-muted" style="font-size:0.85rem;">Cost: 500 points</span>
+                      </div>
+                      <button class="btn btn-outline-gold btn-sm" id="btn-redeem-500">Redeem</button>
+                    </div>
+                    
+                    <div class="reward-item" style="display:flex; justify-content:space-between; align-items:center; padding:1rem; border:1px solid rgba(200,155,60,0.2); border-radius:6px;">
+                      <div>
+                        <strong style="color:var(--c-maroon); font-family:var(--font-heading); font-size:0.95rem;">₹3,000 Off Discount Code</strong><br>
+                        <span class="text-muted" style="font-size:0.85rem;">Cost: 1000 points</span>
+                      </div>
+                      <button class="btn btn-outline-gold btn-sm" id="btn-redeem-1000">Redeem</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 19: Settings -->
+          <div id="dash-settings" class="tab-content hidden">
+            <div class="dash-panel glass-card">
+              <h3>Store Settings</h3>
+              <form class="luxury-form" id="dashboard-settings-form">
+                 <div class="form-group luxury-input-group">
+                   <label>Store Name</label>
+                   <input type="text" value="Javaji Silks">
+                 </div>
+                 <div class="form-group luxury-input-group">
+                   <label>Contact Email</label>
+                   <input type="email" value="info@javajisilks.com">
+                 </div>
+                 <div class="form-group luxury-input-group">
+                   <label>GST Percentage (%)</label>
+                   <input type="number" value="18">
+                 </div>
+                 <button type="submit" class="btn btn-primary mt-1">Save Settings</button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Optional GSAP for heavy animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Javaji Silks</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Icons (FontAwesome) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Auth Stylesheet -->
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="light-mode">
+
+  <div id="login-view" class="admin-wrapper">
+    <div class="split-auth-container">
+      
+      <!-- Left 60%: Heritage Visual Panel -->
+      <div class="auth-visual-panel">
+        <div id="auth-bg-login" class="auth-bg-slide active" style="background-image: url('login_bg.png');"></div>
+        <div id="auth-bg-signup" class="auth-bg-slide" style="background-image: url('signup_bg.png');"></div>
+        <div id="auth-bg-logout" class="auth-bg-slide" style="background-image: url('logout_bg.png');"></div>
+        <div class="auth-visual-overlay"></div>
+        
+        <div class="auth-caption">
+          <span class="auth-tag">Where Tradition Weaves Elegance</span>
+          <h2 id="auth-caption-title">Timeless Tradition.<br>Modern Elegance.</h2>
+          <p id="auth-caption-text">Discover the finest handwoven Kanchipuram silk sarees crafted with passion for generations.</p>
+        </div>
+      </div>
+
+      <!-- Right 40%: Frosted Glass Form Panel -->
+      <div class="auth-form-panel">
+        <button id="close-login-page" class="close-auth-btn-page" title="Return to Boutique"><i class="fas fa-times"></i></button>
+        
+        <!-- Login Form View -->
+        <div id="view-login" class="auth-view active">
+          <div class="auth-header">
+            <img src="logo.png" alt="JS Logo" class="auth-logo">
+            <h3>Welcome Back</h3>
+            <p class="auth-sub">Enter the luxury boutique</p>
+          </div>
+          
+          <form id="admin-login-form" class="luxury-form">
+            <div class="form-group luxury-input-group">
+              <label><i class="far fa-envelope"></i> Email Address</label>
+              <input type="email" id="admin-email" placeholder="admin@mail.com" required>
+            </div>
+            <div class="form-group luxury-input-group">
+              <label><i class="fas fa-lock"></i> Password</label>
+              <input type="password" id="admin-pwd" placeholder="••••••••" required>
+            </div>
+            
+            <div class="form-options">
+              <label class="custom-checkbox">
+                <input type="checkbox" checked>
+                <span class="checkmark"></span>
+                Remember Me
+              </label>
+              <a href="#" class="forgot-link">Forgot Password?</a>
+            </div>
+            
+            <div id="admin-error" class="error-msg hidden mb-1 text-center" style="color: var(--c-danger); font-size: 0.85rem; margin-top: 0.5rem;">Invalid Credentials. Try admin@mail.com / admin@123</div>
+            
+            <button type="submit" class="btn btn-luxury-gradient btn-full">Continue to Elegance &rarr;</button>
+          </form>
+          
+          <div class="auth-divider"><span>or continue with</span></div>
+          <button class="btn btn-google btn-full"><i class="fab fa-google"></i> Continue with Google</button>
+          <p class="auth-switch-text">New to JS Silks? <a href="#" id="switch-to-signup" class="gold-link">Join the JS Family</a></p>
+        </div>
+
+        <!-- Signup Form View -->
+        <div id="view-signup" class="auth-view hidden">
+          <div class="auth-header">
+            <img src="logo.png" alt="JS Logo" class="auth-logo">
+            <h3>Join the JS Family</h3>
+            <p class="auth-sub">Create an account and unlock exclusive collections, offers &amp; experiences.</p>
+          </div>
+          
+          <form id="signup-form" class="luxury-form">
+            <div class="form-group luxury-input-group">
+              <label><i class="far fa-user"></i> Full Name</label>
+              <input type="text" id="signup-name" placeholder="Ananya Reddy" required>
+            </div>
+            <div class="form-group luxury-input-group">
+              <label><i class="far fa-envelope"></i> Email Address</label>
+              <input type="email" id="signup-email" placeholder="ananya@example.com" required>
+            </div>
+            <div class="form-group luxury-input-group">
+              <label><i class="fas fa-phone-alt"></i> Mobile Number</label>
+              <input type="tel" id="signup-phone" placeholder="+91 98765 43210" required>
+            </div>
+            <div class="form-group luxury-input-group">
+              <label><i class="fas fa-lock"></i> Password</label>
+              <input type="password" id="signup-pwd" placeholder="••••••••" required>
+            </div>
+            <div class="form-group luxury-input-group">
+              <label><i class="fas fa-check-circle"></i> Confirm Password</label>
+              <input type="password" id="signup-pwd-confirm" placeholder="••••••••" required>
+            </div>
+            
+            <button type="submit" class="btn btn-luxury-gradient btn-full">Enter the Collection &rarr;</button>
+          </form>
+          
+          <p class="auth-switch-text">Already have an account? <a href="#" id="switch-to-login" class="gold-link">Welcome Back &ndash; Login</a></p>
+        </div>
+
+        <!-- Thank You / Logout View -->
+        <div id="view-logout" class="auth-view hidden text-center">
+          <div class="auth-header">
+            <img src="logo.png" alt="JS Logo" class="auth-logo mb-1">
+            <h3 class="thank-you-title">Thank You for Visiting!</h3>
+            <p class="thank-you-sub">Your elegance journey continues.<br>We'll be waiting to welcome you back.</p>
+          </div>
+          
+          <div class="thank-you-actions">
+            <button id="btn-login-again" class="btn btn-luxury-gradient">Login Again</button>
+            <button id="btn-continue-shopping" class="btn btn-outline-gold">Continue Shopping</button>
+          </div>
+          
+          <div class="trust-badges-grid">
+            <div class="trust-badge"><i class="fas fa-shield-alt"></i><span>Secure Shopping</span></div>
+            <div class="trust-badge"><i class="fas fa-gem"></i><span>Premium Quality</span></div>
+            <div class="trust-badge"><i class="fas fa-globe-asia"></i><span>Worldwide Delivery</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
